@@ -1,6 +1,6 @@
 Actuellement sous construction !
 
-**Users**
+*Users*
 
 | Column | Column Type | Details |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Actuellement sous construction !
 | password_digest | string | not null |
 | session_token | string | not null |
 
-**Products**
+*Products*
 | Column | Column Type | Details |
 | --- | --- | --- |
 | id | integer| not null, primary key|
@@ -19,3 +19,12 @@ Actuellement sous construction !
 | shipping_cost | string ? / integer? | not null |
 | location | string | not null |
 | owner_id | integer | not null, indexed, foreign key|
+
+*Reviews*
+| Column | Column Type | Details |
+| --- | --- | --- |
+|id|	integer|	not null, primary key|
+|body|	string|	not null|
+|rating|	integer|	not null|
+|author_id|	integer|	not null, indexed, foreign key|
+|product_id|	integer|	not null, indexed, foreign key|
