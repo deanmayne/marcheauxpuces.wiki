@@ -14,4 +14,4 @@
 ## 7.Bonus: Categories
 * Key product category links should reside at the top of any give page on the site.
 ## 8.Bonus: Favorites
-* Users should have a unified page of products and stores that they have favorited.
+* Users have a unified page of products and stores that they have favorited.
