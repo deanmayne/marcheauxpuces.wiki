@@ -23,8 +23,8 @@ Actuellement sous construction !
 # **Reviews**
 | Column | Column Type | Details |
 | --- | --- | --- |
-|id|	integer|	not null, primary key|
-|body|	string|	not null|
-|rating|	integer|	not null|
-|author_id|	integer|	not null, indexed, foreign key|
-|product_id|	integer|	not null, indexed, foreign key|
+| id | integer | not null, primary key|
+| body | string | not null|
+| rating | integer | not null|
+| author_id | integer | not null, indexed, foreign key|
+| product_id | integer | not null, indexed, foreign key|
