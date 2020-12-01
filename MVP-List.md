@@ -3,6 +3,7 @@
 ## 1.New account creation, login, and guest/demo login
 * Users have the ability to create new accounts, use exisitng accounts to login; otherwise make use of a preexisting demo login.
 ## 2.Hosting on Heroku
+* The entirety of the finalize application can be accessed through a link to where it is hosted on Heroku.com
 ## 3.Product Listings
 * Users have the ability to list products under their store.
 ## 4.Shopping Cart
