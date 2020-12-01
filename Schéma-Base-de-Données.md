@@ -28,3 +28,12 @@ Actuellement sous construction !
 | rating | integer | not null|
 | author_id | integer | not null, indexed, foreign key|
 | product_id | integer | not null, indexed, foreign key|
+
+# **Shopping Cart**
+| Column | Column Type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| product_id | integer | not null, indexed, foreign_key|
+| cart_id | integer | not null, indexed, foreign_key|
+| shopper_id | integer | not null, indexed, foreign_key|
+| quantity | integer | not null |
