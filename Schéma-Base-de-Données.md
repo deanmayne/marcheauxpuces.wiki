@@ -24,7 +24,7 @@ Actuellement sous construction !
 | `owner_id` | integer | not null, indexed, foreign key|
 
 * `owner_id` will be indexed.
-* `product_id`s will belong to a user referencing the `Users` table using `owner_id`.
+* `product_id`s will belong to a user referencing the `users` table using `owner_id`.
 
 
 # **Reviews**
@@ -37,10 +37,10 @@ Actuellement sous construction !
 | `product_id` | integer | not null, indexed, foreign key|
 
 * `author_id` and `product_id` will be indexed.
-* Reviews will belong to a user referencing the `Users` table using `author_id`.
-* Reviews will belong to a product referencing the `Products` table using `product_id`.
+* Reviews will belong to a user referencing the `users` table using `author_id`.
+* Reviews will belong to a product referencing the `products` table using `product_id`.
 
-# **Shopping Cart**
+# **Cart**
 | `column` | `col_type` | `details` |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
@@ -50,5 +50,5 @@ Actuellement sous construction !
 | `quantity` | integer | not null |
 
 * `cart_id`,`product_id`, and `shopper_id` will be indexed.
-* Carts will belong to a user referencing the `Users` table using `shopper_id`.
-* Carts will have many products by referencing the `Products` table using `product_id`.
+* Carts will belong to a user referencing the `users` table using `shopper_id`.
+* Carts will have many products by referencing the `products` table using `product_id`.
