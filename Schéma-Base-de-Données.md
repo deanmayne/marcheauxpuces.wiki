@@ -6,9 +6,9 @@ Actuellement sous construction !
 | --- | --- | --- |
 | id | integer | not null |
 | name | string | not null |
-| username | string | not null, unique |
+| username | string | not null, indexed, unique|
 | password_digest | string | not null |
-| session_token | string | not null |
+| session_token | string | not null, indexed, unique |
 
 # **Products**
 | Column | Column Type | Details |
