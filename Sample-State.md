@@ -1,27 +1,27 @@
 _Actuellement sous construction !_
+{
+    entities: {
+        users: {},
+        products: {},
+        reviews: {},
+        carts: {}
+    }
 
-`{`
-`entities: {`
-     `users: {},`
-     `products: {},`
-     `reviews: {},`
-     `carts: {}`
-`}`
+    UI: {
+        loading: true/false
+        modalOpen: true/false
+    }
 
-`UI: {`
-     `loading: true/false`
-     `modalOpen: true/false`
-`}`
+    session: {
+        currentUserId : 1
+    }
 
-`session: {`
-     `currentUserId : 1`
-`}`
+    errors: {
+        userErrors: [],
+        sessionErrors: [],
+        productErrors: [],
+        reviewErrors: [],
+        cartErrors: []
 
-`errors: {`
-     `userErrors: [],`
-     `sessionErrors: [],`
-     `productErrors: [],`
-     `reviewErrors: [],`
-     `cartErrors: []`
-
-`}`
+    }
+}
