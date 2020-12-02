@@ -2,7 +2,7 @@ _Actuellement sous construction !_
 
 ## `users`
 
-| `column` | `col_type` | `details` |
+| `column_name` | `data_type` | `details` |
 | --- | --- | --- |
 | `id` | integer | not null |
 | `name` | string | not null |
@@ -14,7 +14,7 @@ _Actuellement sous construction !_
 
 
 ## `products`
-| `column` | `col_type` | `details` |
+| `column_name` | `data_type` | `details` |
 | --- | --- | --- |
 | `id` | integer| not null, primary key|
 | `name` | string | not null |
@@ -28,7 +28,7 @@ _Actuellement sous construction !_
 
 
 ## `reviews`
-| `column` | `col_type` | `details` |
+| `column_name` | `data_type` | `details` |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
 | `body` | string | not null|
