@@ -40,7 +40,7 @@ Actuellement sous construction !
 * Reviews will belong to a user referencing the `users` table using `author_id`.
 * Reviews will belong to a product referencing the `products` table using `product_id`.
 
-# **Cart**
+# **Carts**
 | `column` | `col_type` | `details` |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
