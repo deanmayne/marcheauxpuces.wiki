@@ -1,6 +1,6 @@
 Actuellement sous construction !
 
-# `users`
+## `users`
 
 | `column` | `col_type` | `details` |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Actuellement sous construction !
 * `username` and `session_token` will be indexed and be unique
 
 
-# `products`
+## `products`
 | `column` | `col_type` | `details` |
 | --- | --- | --- |
 | `id` | integer| not null, primary key|
@@ -27,7 +27,7 @@ Actuellement sous construction !
 * `product_id`s will belong to a user referencing the `users` table using `owner_id`.
 
 
-# `reviews`
+## `reviews`
 | `column` | `col_type` | `details` |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
@@ -40,7 +40,7 @@ Actuellement sous construction !
 * Reviews will belong to a user referencing the `users` table using `author_id`.
 * Reviews will belong to a product referencing the `products` table using `product_id`.
 
-# `carts`
+## `carts`
 | `column` | `col_type` | `details` |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
