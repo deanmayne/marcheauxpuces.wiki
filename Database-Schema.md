@@ -1,5 +1,3 @@
-_Actuellement sous construction !_
-
 ## `users`
 
 | `column_name` | `data_type` | `details` |
