@@ -9,7 +9,7 @@ _Actuellement sous construction !_
     }
 
     UI: {
-        loading: true/false
+        loading: true/false,
         modalOpen: true/false
     }
 
