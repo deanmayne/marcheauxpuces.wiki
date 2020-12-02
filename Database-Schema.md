@@ -17,6 +17,7 @@
 | `id` | integer| not null, primary key|
 | `name` | string | not null |
 | `description` | string | not null |
+| `category` | string | not null |
 | `shipping_cost` | string ? / integer? | not null |
 | `location` | string | not null |
 | `owner_id` | integer | not null, indexed, foreign key|
