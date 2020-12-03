@@ -32,7 +32,6 @@
             1: {
                 id: 1,
                     product_id: 1,
-                        cart_id: 1,
                             shopper_id: 1,
                                 quantity: 1, 
 
