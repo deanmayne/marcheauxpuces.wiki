@@ -44,11 +44,10 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
 | `product_id` | integer | not null, indexed, foreign key|
-| `cart_id` | integer | not null, indexed|
 | `shopper_id` | integer | not null, indexed, foreign key|
 | `quantity` | integer | not null |
 
-* `cart_id` will be self-referential to individual carts in the `carts` table.
-* `cart_id`,`product_id`, and `shopper_id` will be indexed.
+
+* `product_id` and `shopper_id` will be indexed.
 * Carts will belong to a user referencing the `users` table using `shopper_id`.
 * Carts will have many products by referencing the `products` table using `product_id`.
