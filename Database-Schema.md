@@ -1,6 +1,6 @@
 ## `users`
 
-| `column_name` | `data_type` | `details` |
+| **column_name** | **data_type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null |
 | `name` | string | not null |
@@ -12,13 +12,13 @@
 
 
 ## `products`
-| `column_name` | `data_type` | `details` |
+| **column_name** | **data_type** | **details** |
 | --- | --- | --- |
 | `id` | integer| not null, primary key|
 | `name` | string | not null |
-| `description` | string | not null |
+| `description` | text | not null |
 | `category` | string | not null |
-| `shipping_cost` | string ? / integer? | not null |
+| `free_shipping` | boolean | not null |
 | `location` | string | not null |
 | `owner_id` | integer | not null, indexed, foreign key|
 
@@ -27,10 +27,10 @@
 
 
 ## `reviews`
-| `column_name` | `data_type` | `details` |
+| **column_name** | **data_type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
-| `body` | string | not null|
+| `body` | text | not null|
 | `rating` | integer | not null|
 | `author_id` | integer | not null, indexed, foreign key|
 | `product_id` | integer | not null, indexed, foreign key|
@@ -40,7 +40,7 @@
 * Reviews will belong to a product referencing the `products` table using `product_id`.
 
 ## `carts`
-| `column` | `col_type` | `details` |
+| **column_name** | **data_type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
 | `product_id` | integer | not null, indexed, foreign key|
@@ -48,6 +48,7 @@
 | `shopper_id` | integer | not null, indexed, foreign key|
 | `quantity` | integer | not null |
 
+* `cart_id` will be self-referential to individual carts in the `carts` table.
 * `cart_id`,`product_id`, and `shopper_id` will be indexed.
 * Carts will belong to a user referencing the `users` table using `shopper_id`.
 * Carts will have many products by referencing the `products` table using `product_id`.
