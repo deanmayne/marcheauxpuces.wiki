@@ -7,8 +7,6 @@
                 id: 1,
                     name: "Dean",
                         username: "deanmayne",
-                            password_digest: "oifugobergdofoihudgef",
-                                session_token: "b4j5iuy4gr4iu8yrugh",
                 },
         },
         products: {
@@ -42,7 +40,7 @@
         },
     },
 
-    UI: {
+    ui: {
         loading: true / false,
             modalOpen: true / false,
         },
