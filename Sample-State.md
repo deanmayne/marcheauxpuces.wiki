@@ -14,9 +14,9 @@
                 id: 1,
                     name: "Eiffel Tower",
                         description: "This needs no description",
-                            shipping_cost: true / false,
+                            shippingCost: true / false,
                                 location: "Paris, FR",
-                                    owner_id: 1,
+                                    ownerId: 1,
                     },
         },
         reviews: {
@@ -24,15 +24,15 @@
                 id: 1,
                     body: "unlike anything you've ever seen !",
                         rating: 5,
-                            author_id: 1,
-                                product_id: 1,
+                            authorId: 1,
+                                productId: 1,
                     },
         },
         carts: {
             1: {
                 id: 1,
-                    product_id: 1,
-                            shopper_id: 1,
+                    productId: 1,
+                            shopperId: 1,
                                 quantity: 1, 
 
                 },
