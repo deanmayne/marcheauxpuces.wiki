@@ -1,4 +1,5 @@
 # HTML
+* `GET` `static_pages#root`
 
 # API Endpoints
 
