@@ -10,6 +10,7 @@
 ## `products`
 * `GET /api/products` - to show all products from any users store available on the site.
 * `GET /api/products/:product_id` - to show individual product information.
+* `GET /api/products/:owner_id` - to show individual product information owned by a specific user.
 * `POST /api/products` - to add a product to the site (will require a user_id as a parameter).
 
 ## `reviews`
