@@ -17,8 +17,7 @@
 | `id` | integer| not null, primary key|
 | `name` | string | not null |
 | `description` | text | not null |
-| `price_dollars` | integer | not null |
-| `price_cents` | integer | not null |
+| `price` | string | not null |
 | `category` | string | not null |
 | `free_shipping` | boolean | not null |
 | `location` | string | not null |
