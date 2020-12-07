@@ -1,5 +1,3 @@
-_Actuellement sous construction !_
-
 * `/users/:userId` - user show page (to show user products).
 
 * `/products`- products index page.
