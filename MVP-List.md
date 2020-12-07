@@ -10,6 +10,7 @@ Le Marché aux Puces allows for users to buy and sell handmade, vintage, and pre
 * Users have the ability to list products under their store.
 * Products have a name, description, price, shipping, and ship from location information.
 * The above attributes have the ability to be edited.
+* Users have the ability to delete products from their store.
 ## 4.Shopping Cart
 * Users have the ability to add products to and view their shopping carts.
 * Conversely, users have the ability to remove items from their shopping carts.
