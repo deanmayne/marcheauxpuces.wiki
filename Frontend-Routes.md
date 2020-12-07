@@ -14,7 +14,7 @@
 * * `SessionForm`
 
 * `/cart` - show page for individual user cart with or without products.
-* *`ShoppingCartIndex`
+* * `ShoppingCartIndex`
 * * * `ShoppingCartIndexItem`
 
 
