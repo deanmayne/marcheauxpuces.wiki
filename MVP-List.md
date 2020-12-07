@@ -4,7 +4,7 @@ Le Marché aux Puces allows for users to buy and sell handmade, vintage, and pre
 * Users have the ability to create new accounts, edit profiles, and delete profiles/accounts.
 * Use existing accounts to login.
 * A guest/demo login button to allow for full site functionality without signing up.
-## 2.Hosting on Heroku
+## 2.Hosting on Heroku (should take a few hours to complete at most)
 * The entirety of the finalize application can be accessed through a link to where it is hosted on Heroku.com
 ## 3.Product Listings (2 days to complete)
 * Users have the ability to list products under their store.
@@ -23,4 +23,4 @@ Le Marché aux Puces allows for users to buy and sell handmade, vintage, and pre
 * Such as: Home & Lifestyle, Art and Collectibles, Clothing, etc.
 ## 8.Bonus: Favorites (1 day to complete)
 * Users have a unified page of products and stores that they have favorited.
-## 9.Production README
+## 9.Production README (should only take 1-2 hours to complete at most)
