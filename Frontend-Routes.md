@@ -1,4 +1,7 @@
 * `/users/:userId` - user show page (to show user products).
+  * `UserShow`
+    * `ProductItemIndex`
+      * `ProductItem`
 
 * `/products`- products index page.
   * `ProductItemIndex`
