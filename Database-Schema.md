@@ -1,6 +1,6 @@
 ## `users`
 
-| **column_name** | **data_type** | **details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null |
 | `name` | string | not null |
@@ -29,7 +29,7 @@
 
 
 ## `reviews`
-| **column_name** | **data_type** | **details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
 | `body` | text | not null|
@@ -42,7 +42,7 @@
 * Reviews will belong to a product referencing the `products` table using `product_id`.
 
 ## `carts`
-| **column_name** | **data_type** | **details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
 | `product_id` | integer | not null, indexed, foreign key|
